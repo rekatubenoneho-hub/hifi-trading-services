@@ -1,0 +1,8 @@
+@import "tailwindcss";
+
+@layer base {
+  body {
+    @apply bg-[#0B0B0E] text-gray-100;
+    font-family: 'Montserrat', sans-serif;
+  }
+}
